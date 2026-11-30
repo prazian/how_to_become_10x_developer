@@ -8,11 +8,11 @@ on:
       min_commits:
         description: "Minimum number of fake commits to generate"
         required: false
-        default: "5"
+        default: "75"
       max_commits:
         description: "Maximum number of fake commits to generate"
         required: false
-        default: "45"
+        default: "300"
 
 jobs:
   generate_commits:
